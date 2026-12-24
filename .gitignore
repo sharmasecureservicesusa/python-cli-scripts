@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Backups and temporary files
+*.bak
+*.swp
+*.tmp
+*~
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Scraper output and caches
+downloads/
+pyscrape/
+collages/
+*.log
+*.csv
+manifest.json
+visited_links.txt
+downloaded_hashes.txt
+failed_links.txt
+links.txt
+storage_state.json
+
+# Sensitive files / credentials
+*.secret
+*.xml
+cos_cred.xml
+*.token
+*.key

@@ -1,0 +1,12 @@
+# Python CLI Scripts Dependencies
+# Core Playwright browser automation
+playwright>=1.40.0
+
+# Image processing and validation
+Pillow>=10.0.0
+
+# Tencent Cloud COS SDK
+cos-python-sdk-v5>=5.1.9
+
+# Progress bar support
+tqdm>=4.66.0
