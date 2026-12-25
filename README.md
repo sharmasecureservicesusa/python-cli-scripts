@@ -102,7 +102,7 @@ python scraper/playright.py -u https://example.com/gallery -o C:\Images\TargetSi
 
 #### 3. Establish Cookies via Visible GUI Window
 ```powershell
-python scraper/playright.py -u https://protected-site.com --pop-browser
+python scraper/playright.py -u https://example.com --pop-browser
 ```
 
 #### 4. Import Cookies from Firefox Profile/Container
@@ -156,7 +156,7 @@ python scraper/playright.py -u https://example.com --dry-run
 | `--min-height` | Integer | `150` | Minimum image height in pixels. |
 | `--page-concurrency` | Integer | `3` | Maximum simultaneous page tabs. |
 | `--media-concurrency`| Integer | `8` | Maximum simultaneous media downloads. |
-| `--proxy` | String | `None` | Proxy server URL (`http://...` or `socks5://...`). |
+| `--proxy` | String | `None` | Proxy server URL (`http://example.com` or `socks5://example.com`). |
 | `--proxy-file` | Path | `None` | File with one proxy URL per line for rotation. |
 | `--headed` | Flag | `False` | Launch visible browser for inspection and debugging. |
 | `--dry-run` | Flag | `False` | Preview discovered links without writing files to disk. |
@@ -183,7 +183,7 @@ Invoke-ImgScrape -Url "https://example.com" -PopBrowser
 Invoke-ImgScrape -Url "https://example.com" -FirefoxProfile "Shopping"
 
 # 3. Scrape endless scroll gallery:
-Invoke-ImgScrape -Url "https://scrolller.com/r/Ifyouhadtochoosejust1"
+Invoke-ImgScrape -Url "https://example.com/r/Ifyouhadtochoosejust1"
 
 # 4. Crawl full gallery with custom output folder:
 Invoke-ImgScrape -Url "https://example.com/gallery" -Output "C:\Images\Example" -Crawl
@@ -359,5 +359,5 @@ All self-test validation assertions PASSED successfully!
    python tencosup/upload_images.py --test
    ```
 3. **Repository Sync**:
-   - Remote URL: `https://github.com/sharmasecureservicesusa/python-cli-scripts`
+   - Remote URL: `https://example.com/sharmasecureservicesusa/python-cli-scripts`
    - Visibility: Internal

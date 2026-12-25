@@ -33,7 +33,7 @@ function Invoke-ImgScrape {
           - Output: dual manifest reporting (manifest.csv & manifest.json), resumable deduplication
 
     .PARAMETER Url
-        The website URL to scrape. Defaults to 'https://hotnessrater.com/list-all-celebrities'.
+        The website URL to scrape. Defaults to 'https://example.com/list-all-celebrities'.
 
     .PARAMETER Output
         Custom output directory for downloaded media and manifest.
@@ -122,7 +122,7 @@ function Invoke-ImgScrape {
 
     .EXAMPLE
         # Scrape endless scroll gallery (Scrolller test URL):
-        Invoke-ImgScrape -Url "https://scrolller.com/r/Ifyouhadtochoosejust1"
+        Invoke-ImgScrape -Url "https://example.com/r/Ifyouhadtochoosejust1"
 
     .EXAMPLE
         # Interactive login for protected sites:
